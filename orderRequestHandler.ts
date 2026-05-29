@@ -114,7 +114,7 @@ export function orderRequestHandler(data: CreateOrderProps): OrderResponse {
     }
 
     // exectue the trade
-    if (quantity <= availableBestPrice.quantity) {
+ ``   if (quantity <= availableBestPrice.quantity) {
       engineManager.deductDataFromOrderBook(
         symbol,
         side === "long" ? "asks" : "bids",
